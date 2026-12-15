@@ -1,48 +1,179 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+      name="description"
+      content="Busserz is a Stockholm based startup aiming to help the hospitality business help itself out of the digital stone-age. Build restaurant sites and displays on the External API."
     />
-    <!-- Chrome, Firefox OS and Opera -->
-    <meta name="theme-color" content="#000000">
-    <!-- Windows Phone -->
-    <meta name="msapplication-navbutton-color" content="#000000">
-    <!-- iOS Safari -->
-    <meta name="apple-mobile-web-app-status-bar-style" content="#000000">
+    <meta name="theme-color" content="#a84800" />
+    <title>Busserz — Hospitality data made simple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Roboto+Mono:wght@500&family=Roboto+Slab:wght@600&display=swap"
       rel="stylesheet"
-      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
-      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
-      crossorigin="anonymous"
     />
-    <title>Busserz - The Great Platform</title>
-    <style>
-      @font-face {
-        font-family: audiowide;
-        src: url(Audiowide.ttf);
-      }
-      html,
-      body {
-        background-color: black;
-        color: blanchedalmond;
-        height: 100%;
-      }
-      h1 {
-        font-family: audiowide;
-      }
-    </style>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="h-100 d-flex justify-content-center">
-      <span class="my-auto">
-        <h1 class="display-5">BUSSERZ</h1>
-        <p class="lead">The Great Platform</p>
-        <p class="lead">Coming to the masses soon ...</p class="lead">
-        <p class="lead">500 pilots on the way in Sweden</p class="lead">
-      </span>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page">
+      <header class="hero wrap">
+        <p class="brand">Busserz</p>
+        <h1>Build on Busserz</h1>
+        <p class="hero-lead">
+          Tech partners use the External API to read restaurant menus, products,
+          and assets from a single source of truth.
+        </p>
+        <div class="cta-row">
+          <a
+            class="btn btn-primary"
+            href="https://github.com/Busserz/ext-web-template-1"
+          >
+            Restaurant templates
+          </a>
+          <a class="btn btn-secondary" href="https://busserz.com/developers">
+            Developer docs
+          </a>
+        </div>
+      </header>
+
+      <main id="main" class="wrap">
+        <section class="section" aria-labelledby="orient-heading">
+          <p class="section-eyebrow">For builders</p>
+          <h2 id="orient-heading">What you get here</h2>
+          <p class="section-lead">
+            This GitHub org is the public surface for restaurant templates and
+            integration starters. Full product and commercial pages live on
+            busserz.com.
+          </p>
+          <ul class="orient-list">
+            <li>
+              <strong>Starter templates</strong>
+              <p>
+                Fork a Next.js restaurant site already wired to live workspace
+                data — menus, products, about, and contact.
+              </p>
+            </li>
+            <li>
+              <strong>API credentials</strong>
+              <p>
+                Ask a workspace administrator to create a key in
+                <a href="https://app.busserz.com">app.busserz.com</a>. Requests
+                use <code>x-bz-api-key</code> and <code>x-bz-space-id</code>.
+              </p>
+            </li>
+            <li>
+              <strong>Interactive API reference</strong>
+              <p>
+                Explore products, menus, menu groups, and assets in the
+                <a href="https://swagger.busserz.com/">OpenAPI docs</a>.
+              </p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section" aria-labelledby="template-heading">
+          <p class="section-eyebrow">Featured</p>
+          <h2 id="template-heading">Restaurant template</h2>
+          <p class="section-lead">
+            Starter templates for restaurant integrations are available in this
+            org.
+          </p>
+          <div class="template">
+            <div>
+              <div class="template-meta">
+                <h3 class="template-name">ext-web-template-1</h3>
+                <p class="template-stack">Next.js · External API</p>
+              </div>
+              <p>
+                A restaurant website starter for menus, products, about, and
+                contact — connected to Busserz workspace data via API key and
+                workspace id.
+              </p>
+            </div>
+            <div class="cta-row">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/Busserz/ext-web-template-1"
+              >
+                Open template
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="next-heading">
+          <p class="section-eyebrow">Outbound</p>
+          <h2 id="next-heading">Where to go next</h2>
+          <ul class="next-links">
+            <li>
+              <a href="https://busserz.com/developers">
+                Developers hub
+                <span>busserz.com/developers</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://busserz.com/developers/getting-started">
+                Getting started
+                <span>Credentials, headers, first request</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://swagger.busserz.com/">
+                API docs
+                <span>swagger.busserz.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://busserz.com">
+                Product site
+                <span>busserz.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://busserz.com/for-partners">
+                For partners
+                <span>Commercial partner pitch</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="wrap footer-inner">
+          <p class="footer-tagline">
+            The start of connecting everything to a single source of truth.
+          </p>
+          <div class="footer-meta">
+            <p class="footer-copy">
+              © <span id="year"></span> Busserz IO AB. All rights reserved.
+            </p>
+            <ul class="socials">
+              <li>
+                <a href="https://github.com/Busserz">GitHub</a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/company/busserz/posts/?feedView=all"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a href="https://www.youtube.com/@Busserz">YouTube</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </footer>
     </div>
+    <script>
+      document.getElementById("year").textContent = String(
+        new Date().getFullYear(),
+      );
+    </script>
   </body>
 </html>
